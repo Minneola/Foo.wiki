@@ -32,6 +32,8 @@ class Book extends StaleBread
 }
 ```
 
+### OldBreadTrait
+When a Bread uses this Trait, they wont be deleted. They'll get an entity flag and can not be found with normal selects.
 
 ## Files
 ## Akinates
