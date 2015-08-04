@@ -15,5 +15,23 @@ Smile::post('welcome', function()
 ```
 
 ## Breads
+
+Breads are the Entities of Foo.
+```php
+<?php
+
+namespace App\Breads;
+
+use Minneola\TestFoo\Bread\OldBreadTrait;
+use Minneola\TestFoo\Bread\StaleBread;
+
+class Book extends StaleBread
+{
+   use OldBreadTrait;
+
+}
+```
+
+
 ## Files
 ## Akinates
